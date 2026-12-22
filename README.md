@@ -8,3 +8,6 @@ Automatically copies the URL of the active tab from a web browser to the clipboa
 ## Utilities
 [Connect to AirPods](https://github.com/calikasten/scripts/blob/main/scripts/connect-to-airpods.sh) <br>
 Uses [blueutil](https://github.com/toy/blueutil) to force connect to AirPod's MAC address.
+
+[Meeting Light](https://github.com/calikasten/scripts/blob/main/scripts/meeting-light.sh) <br>
+A Bash script that turns on a light when the microphone is in use, so people know you're on a call. [OverSight](https://objective-see.org/products/oversight.html) detects the mic, and two Apple Shortcuts (`Busy Light` and `Free Light`) control the light through Apple Home. It covers scheduled and impromptu calls, with no calendar sync.
