@@ -14,4 +14,4 @@ A Bash script that turns on a light when the microphone is in use, so people kno
 
 ## Work
 [Fathom Meeting Notes Automation](https://github.com/calikasten/scripts/tree/main/scripts/fathom-meeting-notes-automation) <br>
-Fathom exports meeting summaries as raw text full of markdown timestamp links, inline bold prefixes, and inconsistent header levels. This pipeline turns each Fathom note into a clean markdown file saved within an Obsidian vault directory.
+Watches Dropbox for raw Fathom meeting summaries dropped by Zapier, reformats them into clean markdown, and saves the result to the desired directory.
