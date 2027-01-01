@@ -1,8 +1,8 @@
 -- Triggered by launchd when a new .txt lands in the Fathom Meeting Notes Dropbox folder
 -- Delegates the formatting work to format_fathom_notes.py and writes the result to iCloud Drive with the same basename and a .md extension.
 
-property outputFolder : "/Users/ckasten/Library/Mobile Documents/com~apple~CloudDocs/SPINS/_INBOX"
-property pythonScript : "/Users/ckasten/Scripts/format_fathom_notes.py"
+property outputFolder : (system attribute "HOME") & "/Library/Mobile Documents/com~apple~CloudDocs/SPINS/_INBOX"
+property pythonScript : (system attribute "HOME") & "/Scripts/format_fathom_notes.py"
 
 on run argv
 	if (count of argv) is 0 then

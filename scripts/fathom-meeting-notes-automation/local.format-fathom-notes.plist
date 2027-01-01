@@ -10,7 +10,7 @@
   <array>
     <string>/bin/bash</string>
     <string>-c</string>
-    <string>INBOX="/Users/ckasten/Library/CloudStorage/Dropbox/Fathom Meeting Notes"; PROCESSED="$INBOX/processed"; SCRIPT="/Users/ckasten/Scripts/format-fathom-notes.applescript"; mkdir -p "$PROCESSED"; found=0; for f in "$INBOX"/*.txt; do [ -e "$f" ] || continue; found=1; echo "[$(date)] Processing: $f"; if /usr/bin/osascript "$SCRIPT" "$f"; then mv "$f" "$PROCESSED/"; echo "[$(date)] Done: $(basename "$f")"; else echo "[$(date)] FAILED: $f"; fi; done; [ $found -eq 0 ] &amp;&amp; echo "[$(date)] Tick - no files"</string>
+    <string>exec &gt;&gt;"$HOME/Library/Logs/fathomwatcher.log" 2&gt;&gt;"$HOME/Library/Logs/fathomwatcher.err"; INBOX="$HOME/Library/CloudStorage/Dropbox/Fathom Meeting Notes"; PROCESSED="$INBOX/processed"; SCRIPT="$HOME/Scripts/format-fathom-notes.applescript"; mkdir -p "$PROCESSED"; found=0; for f in "$INBOX"/*.txt; do [ -e "$f" ] || continue; found=1; echo "[$(date)] Processing: $f"; if /usr/bin/osascript "$SCRIPT" "$f"; then mv "$f" "$PROCESSED/"; echo "[$(date)] Done: $(basename "$f")"; else echo "[$(date)] FAILED: $f"; fi; done; [ $found -eq 0 ] &amp;&amp; echo "[$(date)] Tick - no files"</string>
   </array>
 
   <key>StartInterval</key>
@@ -18,11 +18,5 @@
 
   <key>RunAtLoad</key>
   <true/>
-
-  <key>StandardOutPath</key>
-  <string>/Users/ckasten/Library/Logs/fathomwatcher.log</string>
-
-  <key>StandardErrorPath</key>
-  <string>/Users/ckasten/Library/Logs/fathomwatcher.err</string>
 </dict>
 </plist>
