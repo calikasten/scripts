@@ -13,5 +13,5 @@ Uses [blueutil](https://github.com/toy/blueutil) to force connect to AirPod's MA
 A Bash script that turns on a light when the microphone is in use, so people know you're on a call. [OverSight](https://objective-see.org/products/oversight.html) detects the mic, and two Apple Shortcuts (`Busy Light` and `Free Light`) control the light through Apple Home. It covers scheduled and impromptu calls, with no calendar sync.
 
 ## Work
-[Fathom Meeting Notes Automation](https://github.com/calikasten/scripts/tree/main/scripts/format-fathom-meeting-notes) <br>
+[Fathom Meeting Notes Automation](https://github.com/calikasten/scripts/tree/main/scripts/fathom-meeting-notes-automation) <br>
 Fathom exports meeting summaries as raw text full of markdown timestamp links, inline bold prefixes, and inconsistent header levels. This pipeline turns each Fathom note into a clean markdown file saved within an Obsidian vault directory.

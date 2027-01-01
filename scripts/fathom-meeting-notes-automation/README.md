@@ -35,7 +35,7 @@ Fathom exports meeting summaries as raw text full of markdown timestamp links, i
 
 ```
 git clone https://github.com/calikasten/scripts.git
-cd scripts/scripts/format-fathom-meeting-notes
+cd scripts/scripts/fathom-meeting-notes-automation
 ```
 
 2. If your folders are different, edit `INBOX` in the `.plist` file and `outputFolder` in the `.applescript` file.
