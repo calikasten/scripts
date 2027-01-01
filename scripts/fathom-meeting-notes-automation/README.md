@@ -1,8 +1,7 @@
-# Format Fathom Meeting Notes
-Watches Dropbox for raw Fathom meeting summaries dropped by Zapier, reformats them into clean markdown, and saves the result to the desired directory. Last Updated 12/31/2026.
+# Fathom Meeting Notes Automation
+Watches Dropbox for raw Fathom meeting summaries dropped by Zapier, reformats them into clean markdown, and saves the result to the desired directory.
 
 ## What It Does
-
 Fathom exports meeting summaries as raw text full of markdown timestamp links, inline bold prefixes, and inconsistent header levels. This pipeline turns each Fathom note into a clean markdown file saved within an Obsidian vault directory.
 
 ## How It Works
